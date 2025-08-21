@@ -1437,6 +1437,12 @@ input, select, textarea {
 			#header .content p br {
 				display: none;
 			}
+			 .logito {
+				width: 120px;
+				height: 70px;
+				
+				
+			}
 
 		}
 
@@ -1456,6 +1462,11 @@ input, select, textarea {
 				height: 4.75rem;
 				line-height: 4.75rem;
 			}
+			#header .logito {
+				width: 75px;
+				height: 50px;
+				
+			}
 
 				#header .logo .icon:before {
 					font-size: 1.75rem;
@@ -1473,6 +1484,9 @@ input, select, textarea {
 
 		@media screen and (max-width: 480px) {
 
+			#wrapper {
+				background-position: center center;
+			}
 			#header {
 				padding: 1.5rem 0;
 			}
